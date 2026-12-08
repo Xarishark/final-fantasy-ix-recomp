@@ -10,7 +10,8 @@
       "role": "disc",
       "formats": [
         { "type": "file", "extensions": ["cue", "chd", "iso", "img"] }
-      ]
+      ],
+      "check": { "ids": ["SLUS-01251"] }
     }
   ],
   "start": {
